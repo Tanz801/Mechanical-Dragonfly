@@ -17,13 +17,21 @@ The this rotation drives 2 slider crank mechanisms with the same settings but sl
 
 ## Prints:
 D_spacer x7
+
 x_spacer x8
+
 thorax_gear_1 x8
+
 slider_crank_shaft x2
+
 gear_rack x2
+
 gear_rack_sliding_component x2
+
 bevel_gear_small x2
+
 bevel_gear_large x2
+
 
 everything else x1
 
